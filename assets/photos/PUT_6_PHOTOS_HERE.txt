@@ -1,0 +1,10 @@
+Place your 6 photos of Miss po in this folder with these exact filenames:
+  her1.jpg
+  her2.jpg
+  her3.jpg
+  her4.jpg
+  her5.jpg
+  her6.jpg
+
+Note: If any photo is not yet added, the film automatically displays a graceful
+romantic keepsake frame in its place so nothing looks broken.

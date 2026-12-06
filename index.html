@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#f7dce8">
+  <title>To My Miss po, Somewhere Under the Same Sky</title>
+
+  <!-- Romantic Editorial Serif & Clean Modern Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Dreamy Romantic Sky, Bokeh Hearts, Aurora Light Leaks & Twinkling Stars -->
+  <div class="sky-backdrop" aria-hidden="true">
+    <div class="aurora-glow aurora-one"></div>
+    <div class="aurora-glow aurora-two"></div>
+    <div class="aurora-glow aurora-three"></div>
+    <div class="dream-cloud cloud-one"></div>
+    <div class="dream-cloud cloud-two"></div>
+    <div class="starfield" id="starfield"></div>
+    <div class="ambient-particles" id="ambientParticles"></div>
+  </div>
+
+  <!-- Mobile-First Vertical Cinema Frame -->
+  <main class="cinema-stage" id="cinemaStage">
+    <!-- Subtle Top Film Header -->
+    <header class="film-header">
+      <div class="header-left">
+        <span class="sky-star" aria-hidden="true">✦</span>
+        <span class="film-caption">Under the Same Sky</span>
+      </div>
+      <div class="header-right">
+        <span class="scene-badge" id="sceneBadge">Opening</span>
+        <button class="mute-btn" id="muteToggle" type="button" aria-label="Mute or unmute music" title="Toggle music">
+          <span class="mute-icon" id="muteIcon">♪</span>
+          <span class="mute-label" id="muteLabel">Sound</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Thin Top Rose-Gold Progress Line -->
+    <div class="top-progress-track" aria-hidden="true">
+      <div class="top-progress-fill" id="topProgressFill"></div>
+    </div>
+
+    <!-- Audio Status Banner (shown only if audio fails to load or play) -->
+    <div class="audio-notice" id="audioNotice" role="status" aria-live="polite" hidden></div>
+
+    <!-- SCENE 1: OPENING -->
+    <section class="scene scene-opening active" id="scene-1" data-scene-index="0" data-label="Opening" aria-label="Scene 1: Opening">
+      <div class="scene-inner">
+        <div class="chapter-crest reveal-item" style="--delay: 0.05s" aria-hidden="true">❦</div>
+        <p class="eyebrow reveal-item" style="--delay: 0.15s">A love letter in motion, made for you</p>
+        <h1 class="hero-title reveal-item" style="--delay: 0.3s">To My <em>Miss po</em></h1>
+        <p class="hero-subtitle reveal-item" style="--delay: 0.48s">
+          Somewhere under the same sky, there is someone I am grateful for.
+        </p>
+
+        <div class="glowing-heart-wrap reveal-item" style="--delay: 0.65s" aria-hidden="true">
+          <div class="heart-halo-outer"></div>
+          <div class="heart-halo"></div>
+          <div class="heart-core">💖</div>
+        </div>
+
+        <p class="headphone-hint reveal-item" style="--delay: 0.8s">Turn up your volume &amp; tap below</p>
+
+        <button class="primary-pill-btn reveal-item" id="startBtn" type="button" style="--delay: 0.95s">
+          <span>Begin Our Little Film</span>
+          <span class="btn-arrow" aria-hidden="true">♡</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- SCENE 2: A THOUGHT FROM AFAR -->
+    <section class="scene" id="scene-2" data-scene-index="1" data-label="01 · From Afar" aria-label="Scene 2: A Thought From Afar">
+      <div class="scene-inner love-card">
+        <div class="card-glow-ring" aria-hidden="true"></div>
+        <div class="card-corner-flourish" aria-hidden="true">♡</div>
+        <p class="eyebrow reveal-item" style="--delay: 0.15s">01 — A Thought From Afar</p>
+        <h2 class="scene-heading reveal-item" style="--delay: 0.35s">Even with miles between us…</h2>
+        <div class="romantic-divider reveal-item" style="--delay: 0.48s" aria-hidden="true">
+          <span></span><i>♥</i><span></span>
+        </div>
+        <p class="scene-body reveal-item" style="--delay: 0.6s">
+          I wanted to make something personal and unhurried—a quiet little world you could step into and feel how deeply you are thought of. Even when distance separates our days, you have a gentle way of staying close to my heart.
+        </p>
+        <p class="scene-footnote reveal-item" style="--delay: 0.85s">
+          Not a grand gesture to erase everything—just something warm and real, built with you in mind.
+        </p>
+      </div>
+    </section>
+
+    <!-- SCENE 3: APPRECIATION GALLERY (ALL 6 PHOTOS VISIBLE TOGETHER — EXTENDED FOR THE CHORUS) -->
+    <section class="scene scene-gallery" id="scene-3" data-scene-index="2" data-label="02 · Gallery" aria-label="Scene 3: Appreciation Gallery">
+      <div class="gallery-wrapper">
+        <div class="gallery-header">
+          <p class="eyebrow reveal-item" style="--delay: 0.1s">02 — Appreciation Gallery</p>
+          <h2 class="scene-heading gallery-title reveal-item" style="--delay: 0.25s">Six glimpses I adore</h2>
+          <p class="gallery-sub reveal-item" style="--delay: 0.4s">
+            I couldn’t pick just one—each of these holds its own warmth.
+          </p>
+        </div>
+
+        <div class="photo-grid" id="photoGrid">
+          <!-- Photo 1 -->
+          <figure class="photo-card" style="--card-tilt: -1.4deg; --reveal-delay: 0.5s; --ken-delay: 0s;">
+            <div class="photo-frame">
+              <img src="assets/photos/her1.jpeg" alt="Miss po — memory one" data-photo-num="1" loading="eager">
+              <div class="photo-placeholder" hidden>
+                <span class="placeholder-icon">🌸</span>
+                <strong>Memory 01</strong>
+                <small>her1.jpg</small>
+              </div>
+            </div>
+            <figcaption>A warmth that stays with me.</figcaption>
+          </figure>
+
+          <!-- Photo 2 -->
+          <figure class="photo-card" style="--card-tilt: 1.3deg; --reveal-delay: 2.2s; --ken-delay: 1.5s;">
+            <div class="photo-frame">
+              <img src="assets/photos/her2.jpeg" alt="Miss po — memory two" data-photo-num="2" loading="eager">
+              <div class="photo-placeholder" hidden>
+                <span class="placeholder-icon">🌷</span>
+                <strong>Memory 02</strong>
+                <small>her2.jpg</small>
+              </div>
+            </div>
+            <figcaption>Effortless grace in how you are.</figcaption>
+          </figure>
+
+          <!-- Photo 3 -->
+          <figure class="photo-card" style="--card-tilt: -1deg; --reveal-delay: 3.9s; --ken-delay: 3s;">
+            <div class="photo-frame">
+              <img src="assets/photos/her3.jpeg" alt="Miss po — memory three" data-photo-num="3" loading="eager">
+              <div class="photo-placeholder" hidden>
+                <span class="placeholder-icon">🪷</span>
+                <strong>Memory 03</strong>
+                <small>her3.jpg</small>
+              </div>
+            </div>
+            <figcaption>A smile that softens an entire day.</figcaption>
+          </figure>
+
+          <!-- Photo 4 -->
+          <figure class="photo-card" style="--card-tilt: 1.4deg; --reveal-delay: 5.6s; --ken-delay: 4.5s;">
+            <div class="photo-frame">
+              <img src="assets/photos/her4.jpeg" alt="Miss po — memory four" data-photo-num="4" loading="eager">
+              <div class="photo-placeholder" hidden>
+                <span class="placeholder-icon">💖</span>
+                <strong>Memory 04</strong>
+                <small>her4.jpg</small>
+              </div>
+            </div>
+            <figcaption>The quiet charm of your everyday self.</figcaption>
+          </figure>
+
+          <!-- Photo 5 -->
+          <figure class="photo-card" style="--card-tilt: -1.2deg; --reveal-delay: 7.3s; --ken-delay: 6s;">
+            <div class="photo-frame">
+              <img src="assets/photos/her5.jpeg" alt="Miss po — memory five" data-photo-num="5" loading="eager">
+              <div class="photo-placeholder" hidden>
+                <span class="placeholder-icon">🌺</span>
+                <strong>Memory 05</strong>
+                <small>her5.jpg</small>
+              </div>
+            </div>
+            <figcaption>Moments I never take lightly.</figcaption>
+          </figure>
+
+          <!-- Photo 6 -->
+          <figure class="photo-card" style="--card-tilt: 1deg; --reveal-delay: 9.0s; --ken-delay: 7.5s;">
+            <div class="photo-frame">
+              <img src="assets/photos/her6.jpeg" alt="Miss po — memory six" data-photo-num="6" loading="eager">
+              <div class="photo-placeholder" hidden>
+                <span class="placeholder-icon">💐</span>
+                <strong>Memory 06</strong>
+                <small>her6.jpg</small>
+              </div>
+            </div>
+            <figcaption>Simply you—more than enough.</figcaption>
+          </figure>
+        </div>
+
+        <p class="gallery-note reveal-item" style="--delay: 1.4s">Take your time admiring every single frame. ♡</p>
+      </div>
+    </section>
+
+    <!-- SCENE 4: THE LITTLE THINGS -->
+    <section class="scene" id="scene-4" data-scene-index="3" data-label="03 · Little Things" aria-label="Scene 4: The Little Things">
+      <div class="scene-inner love-card">
+        <div class="card-glow-ring" aria-hidden="true"></div>
+        <div class="card-corner-flourish" aria-hidden="true">✿</div>
+        <p class="eyebrow reveal-item" style="--delay: 0.15s">03 — The Little Things</p>
+        <h2 class="scene-heading reveal-item" style="--delay: 0.35s">It’s the small details that make you, you.</h2>
+        <div class="romantic-divider reveal-item" style="--delay: 0.48s" aria-hidden="true">
+          <span></span><i>♥</i><span></span>
+        </div>
+        <p class="scene-body reveal-item" style="--delay: 0.6s">
+          The shift in your expression when something catches you off guard, the warmth of your laugh, the way you tell a story from start to finish, and the ordinary moments of your day that you casually share.
+        </p>
+        <p class="scene-footnote reveal-item" style="--delay: 0.85s">
+          Those unscripted little pieces are what make every conversation with you feel so special.
+        </p>
+      </div>
+    </section>
+
+    <!-- SCENE 5: WHAT I APPRECIATE -->
+    <section class="scene" id="scene-5" data-scene-index="4" data-label="04 · Gratitude" aria-label="Scene 5: What I Appreciate">
+      <div class="scene-inner love-card">
+        <div class="card-glow-ring" aria-hidden="true"></div>
+        <div class="card-corner-flourish" aria-hidden="true">♡</div>
+        <p class="eyebrow reveal-item" style="--delay: 0.15s">04 — What I Appreciate</p>
+        <h2 class="scene-heading reveal-item" style="--delay: 0.35s">Thank you for your time and presence.</h2>
+        <div class="romantic-divider reveal-item" style="--delay: 0.48s" aria-hidden="true">
+          <span></span><i>♥</i><span></span>
+        </div>
+        <p class="scene-body reveal-item" style="--delay: 0.6s">
+          I am genuinely grateful for the hours you make room for, the conversations we’ve shared, the patience you’ve offered when things weren’t effortless, and simply letting me be part of your life.
+        </p>
+        <p class="scene-footnote reveal-item" style="--delay: 0.85s">
+          None of that is ever owed to me, and I never want to treat it like it is.
+        </p>
+      </div>
+    </section>
+
+    <!-- SCENE 6: THE APOLOGY -->
+    <section class="scene" id="scene-6" data-scene-index="5" data-label="05 · Honesty" aria-label="Scene 6: The Apology">
+      <div class="scene-inner love-card">
+        <div class="card-glow-ring" aria-hidden="true"></div>
+        <div class="card-corner-flourish" aria-hidden="true">❦</div>
+        <p class="eyebrow reveal-item" style="--delay: 0.15s">05 — A Sincere Apology</p>
+        <h2 class="scene-heading reveal-item" style="--delay: 0.35s">I’m sorry for the times I fell short.</h2>
+        <div class="romantic-divider reveal-item" style="--delay: 0.48s" aria-hidden="true">
+          <span></span><i>♥</i><span></span>
+        </div>
+        <p class="scene-body reveal-item" style="--delay: 0.6s">
+          I know there were moments when I didn’t listen as carefully as I should have, or when my reactions made things heavier instead of calmer. I’m truly sorry for the frustration or hurt that caused you.
+        </p>
+        <p class="scene-footnote reveal-item" style="--delay: 0.85s">
+          I know a website or a gift cannot fix past moments—and you never owe me forgiveness. I just wanted to own my part sincerely.
+        </p>
+      </div>
+    </section>
+
+    <!-- SCENE 7: WHAT I WANT TO DO BETTER -->
+    <section class="scene" id="scene-7" data-scene-index="6" data-label="06 · Growth" aria-label="Scene 7: What I Want To Do Better">
+      <div class="scene-inner love-card">
+        <div class="card-glow-ring" aria-hidden="true"></div>
+        <div class="card-corner-flourish" aria-hidden="true">✿</div>
+        <p class="eyebrow reveal-item" style="--delay: 0.15s">06 — What I Want To Do Better</p>
+        <h2 class="scene-heading reveal-item" style="--delay: 0.35s">Listening first. Respecting your space.</h2>
+        <div class="romantic-divider reveal-item" style="--delay: 0.48s" aria-hidden="true">
+          <span></span><i>♥</i><span></span>
+        </div>
+        <p class="scene-body reveal-item" style="--delay: 0.6s">
+          Moving forward, I want to listen to understand rather than react, communicate honestly without turning my feelings into rules for you, and always respect your independence, pace, and choices.
+        </p>
+        <p class="scene-footnote reveal-item" style="--delay: 0.85s">
+          Caring for you means wanting you to feel free, heard, and completely at ease.
+        </p>
+      </div>
+    </section>
+
+    <!-- SCENE 8: A PROMISE -->
+    <section class="scene" id="scene-8" data-scene-index="7" data-label="07 · A Promise" aria-label="Scene 8: A Promise">
+      <div class="scene-inner love-card">
+        <div class="card-glow-ring" aria-hidden="true"></div>
+        <div class="card-corner-flourish" aria-hidden="true">♡</div>
+        <p class="eyebrow reveal-item" style="--delay: 0.15s">07 — A Grounded Promise</p>
+        <h2 class="scene-heading reveal-item" style="--delay: 0.35s">Shown through steady actions, not just words.</h2>
+        <div class="romantic-divider reveal-item" style="--delay: 0.48s" aria-hidden="true">
+          <span></span><i>♥</i><span></span>
+        </div>
+        <p class="scene-body reveal-item" style="--delay: 0.6s">
+          I won’t make sweeping, unrealistic promises. What I can offer is consistency: showing up with patience, speaking calmly, honoring your boundaries, and letting my actions prove what words alone cannot.
+        </p>
+        <p class="scene-footnote reveal-item" style="--delay: 0.85s">
+          No pressure to respond in any particular way—only honesty and warmth from my side.
+        </p>
+      </div>
+    </section>
+
+    <!-- SCENE 9: ENDING -->
+    <section class="scene scene-ending" id="scene-9" data-scene-index="8" data-label="Ending" aria-label="Scene 9: Ending">
+      <div class="scene-inner love-card ending-love-card">
+        <div class="card-glow-ring" aria-hidden="true"></div>
+        <p class="eyebrow reveal-item" style="--delay: 0.15s">Under the Same Sky</p>
+        <div class="ending-emblem reveal-item" style="--delay: 0.3s" aria-hidden="true">💖</div>
+        <h2 class="ending-title reveal-item" style="--delay: 0.45s">Thank you for being <em>you.</em></h2>
+        <div class="romantic-divider reveal-item" style="--delay: 0.58s" aria-hidden="true">
+          <span></span><i>♥</i><span></span>
+        </div>
+        <p class="ending-message reveal-item" style="--delay: 0.7s">
+          No matter how many miles are between us, I hope you never forget that you are appreciated.
+        </p>
+        <p class="ending-signature reveal-item" style="--delay: 0.92s">
+          With care, <span class="sig-heart">♡</span>
+        </p>
+        <button class="primary-pill-btn replay-btn reveal-item" id="replayBtn" type="button" style="--delay: 1.1s">
+          <span>Watch Again</span>
+          <span class="btn-arrow" aria-hidden="true">↺</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Bottom Cinema Transport Controls -->
+    <footer class="transport-bar" aria-label="Film playback controls">
+      <button class="control-btn" id="playPauseBtn" type="button" aria-label="Play or pause film" title="Play / Pause">
+        <span id="playPauseIcon">▶</span>
+      </button>
+
+      <span class="timecode" id="timecode" aria-label="Current time and duration">0:00 / 2:56</span>
+
+      <div class="seek-container">
+        <input
+          class="seek-slider"
+          id="seekBar"
+          type="range"
+          min="0"
+          max="175.99"
+          step="0.05"
+          value="0"
+          aria-label="Seek film timeline"
+        >
+      </div>
+
+      <button class="control-btn next-btn" id="nextSceneBtn" type="button" aria-label="Next scene" title="Next scene">
+        <span aria-hidden="true">→</span>
+      </button>
+    </footer>
+  </main>
+
+  <!-- Continuous Falling Flower & Heart Emoji Shower OVER the Page (pointer-events: none so taps pass right through) -->
+  <div class="emoji-shower" id="emojiShower" aria-hidden="true"></div>
+
+  <!-- Supplied Audio Track: Stephen Sanchez - Until I Found You -->
+  <audio id="filmAudio" preload="auto">
+    <source src="assets/music/until-i-found-you.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
